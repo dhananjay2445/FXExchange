@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "B6+1YUtB6Hk=",
+  "success": true,
+  "projectFilePath": "/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/FxExchange.Core.csproj",
+  "expectedPackageFiles": [
+    "/Users/bhawanabhawana/.nuget/packages/microsoft.netcore.app.ref/9.0.17/microsoft.netcore.app.ref.9.0.17.nupkg.sha512",
+    "/Users/bhawanabhawana/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.17/microsoft.aspnetcore.app.ref.9.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

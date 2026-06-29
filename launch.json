@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Debug FxExchange CLI",
+        "type": "coreclr",
+        "request": "launch",
+        "program": "${workspaceFolder}/FxExchange.Cli/bin/Debug/net8.0/fxexchange.dll",
+        "args": ["EUR/DKK", "100"],
+        "cwd": "${workspaceFolder}/FxExchange.Cli",
+        "console": "integratedTerminal",
+        "preLaunchTask": "build"
+      }
+    ]
+  }

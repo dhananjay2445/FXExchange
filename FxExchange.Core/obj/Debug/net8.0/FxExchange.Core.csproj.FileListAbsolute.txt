@@ -1,0 +1,11 @@
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/bin/Debug/net8.0/FxExchange.Core.deps.json
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/bin/Debug/net8.0/FxExchange.Core.dll
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/bin/Debug/net8.0/FxExchange.Core.pdb
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.AssemblyInfoInputs.cache
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.AssemblyInfo.cs
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.csproj.CoreCompileInputs.cache
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.dll
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/refint/FxExchange.Core.dll
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/FxExchange.Core.pdb
+/Users/bhawanabhawana/Downloads/FxExchange/FxExchange.Core/obj/Debug/net8.0/ref/FxExchange.Core.dll
